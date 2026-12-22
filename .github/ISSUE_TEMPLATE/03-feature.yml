@@ -1,0 +1,34 @@
+name: Request a feature
+description: Describe a task you want to accomplish with HT Logi.
+title: "[Feature] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you want to help add your model, use **Volunteer to test a device**. This issue is public. Leave out personal details and serial numbers.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What are you trying to do?
+      description: A real example helps us understand the problem.
+      placeholder: I switch between an editor and a game and need different mouse speeds in each.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: How should HT Logi help?
+      placeholder: I'd like to choose a DPI preset for each app and switch automatically.
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: Device and connection, if relevant
+      description: Include the exact model and whether you use a cable, Bluetooth, or a receiver.
+  - type: checkboxes
+    id: testing
+    attributes:
+      label: Testing
+      options:
+        - label: I can try this feature and report back on GitHub.

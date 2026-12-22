@@ -1,0 +1,8 @@
+import Cocoa
+
+let pid = Int(CommandLine.arguments[1])!
+for w in CGWindowListCopyWindowInfo(.optionOnScreenOnly, 0) as! [[String: Any]]
+where w["kCGWindowOwnerPID"] as? Int == pid && w["kCGWindowLayer"] as? Int == 0 {
+    print(w["kCGWindowNumber"]!)
+    break
+}

@@ -1,0 +1,4 @@
+G502X.usdz b1d2572bde9a822d27000a55d749e7bcdf6a93dc3eab93887ed4a25096e7febd https://resource.logitechg.com/content/dam/gaming/en/ar-models/g502-x/g502-x-corded-black.usdz
+White.usdz 6e3e57fbbfb01ab777d926bd0728f6b817bc9d118aeeacee3767003f53ce5410 https://www.logitechg.com/content/dam/gaming/en/ar-models/g502-x/g502-x-corded-white.usdz
+Yetiblack.usdz 03c4eb8b5f5368b2b9846657558242a45cbaa31d7fc6415faa4aadda782370d5 https://www.logitechg.com/content/dam/gaming/en/ar-models/yeti-gx/yeti-gx-black-ce-blue-microphone-usdz-ar-360.usdz
+Yetiwhite.usdz 9491c3b35a3db24f31cb55ed0b286333ce7ceeae29c3f3bfa66b5de3a26a06ab https://www.logitechg.com/content/dam/gaming/en/ar-models/yeti-gx/yeti-gx-white-ce-blue-microphone-usdz-ar-360.usdz

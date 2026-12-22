@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<plist version="1.0"><dict>
+<key>CFBundleName</key><string>HT Logi</string>
+<key>CFBundleIdentifier</key><string>com.hanleytech.htlogi</string>
+<key>CFBundleExecutable</key><string>HTLogi</string>
+<key>LSMinimumSystemVersion</key><string>26.0</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleIconFile</key><string>Logi</string>
+<key>CFBundleVersion</key><string>8</string>
+<key>CFBundleShortVersionString</key><string>0.6.0</string>
+<key>NSMicrophoneUsageDescription</key><string>Measure the Yeti GX input or record a ten-second test clip when you start a test. Clips stay in memory on this Mac.</string>
+<key>NSInputMonitoringUsageDescription</key><string>Read G502 X settings and measure mouse movement, clicks and scrolling during a test.</string>
+</dict></plist>

@@ -1,0 +1,51 @@
+name: Volunteer to test a device
+description: Help bring your Logitech model to HT Logi. No coding experience needed.
+title: "[Tester] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Have a Logitech device and a Mac?** Put the model and connection in the title. If someone already volunteered for the same setup, add a comment to their issue.
+
+        We'll follow up here on GitHub. This issue is public. Leave out contact details, serial numbers, Bluetooth addresses, and full system reports.
+  - type: input
+    id: model
+    attributes:
+      label: Which Logitech device can you test?
+      description: Include the exact variant printed on the box or device.
+      placeholder: G502 X LIGHTSPEED
+    validations:
+      required: true
+  - type: dropdown
+    id: connection
+    attributes:
+      label: How can you connect it to your Mac?
+      multiple: true
+      options:
+        - USB cable
+        - Bluetooth
+        - LIGHTSPEED receiver
+        - Logi Bolt receiver
+        - Unifying receiver
+        - Other receiver or connection
+        - Unsure
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      description: Choose About This Mac from the Apple menu. Type the version number only.
+    validations:
+      required: true
+  - type: textarea
+    id: interests
+    attributes:
+      label: What would you like to test first?
+      placeholder: I can try the receiver and a USB cable. I'd like to test the thumb buttons.
+  - type: input
+    id: product-id
+    attributes:
+      label: Vendor and product IDs, if known
+      description: These two codes identify a product or receiver. You can skip this field.
+      placeholder: "046D:C099"

@@ -1,0 +1,45 @@
+name: Report a bug
+description: Tell us what went wrong and how to reproduce it.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is public. Remove personal details, serial numbers, Bluetooth addresses, and private file paths. Share only the relevant error text. Please leave out audio clips and full logs.
+  - type: input
+    id: setup
+    attributes:
+      label: Device and connection
+      description: Give the exact model and how it connects. For app-wide problems, write “app only”.
+      placeholder: G502 X wired over USB
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: macOS and HT Logi versions
+      description: Find macOS in About This Mac, and HT Logi in Finder under Get Info. Include whichever versions you know.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What did you do?
+      description: Include the tab or control and how often the problem occurs.
+      placeholder: |
+        1. Open the Yeti GX Input tab.
+        2. Turn the gain wheel.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What happened, and what did you expect?
+      description: Include the exact error message if you saw one.
+    validations:
+      required: true
+  - type: input
+    id: other-apps
+    attributes:
+      label: Other device software running, if any
+      placeholder: G HUB, Logi Options+, or another utility
